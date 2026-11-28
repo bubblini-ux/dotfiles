@@ -1,1 +1,28 @@
-/data/data/com.termux/files/home/dotfiles/termux/.gitconfig
+[credential "https://github.com"]
+	helper = 
+	helper = !/data/data/com.termux/files/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/data/data/com.termux/files/usr/bin/gh auth git-credential
+[user]
+	email = 354426761+bubblini-ux@users.noreply.github.com
+	name = bubblini-ux
+[init]
+	defaultBranch = main
+[transfer]
+	fsckObjects = true
+[fetch]
+	fsckObjects = true
+[receive]
+	fsckObjects = true
+[protocol]
+	version = 2
+[core]
+	sharedRepository = 0600
+[safe]
+	directory = /storage/emulated/0/Documents/x11-vnc-roku
+	directory = /storage/emulated/0/DCIM/Camera/yt_upload
+	directory = /data/data/com.termux/files/home/storage/shared/Documents/imagemagick
+	directory = /data/data/com.termux/files/home/storage/shared/Documents/superdiscount-webp-build
+	directory = /storage/emulated/0/Documents/war-chest
+	directory = /sdcard/Documents/war-chest
